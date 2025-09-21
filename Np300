@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NP300 Immobiliser Kit | Secure Your Navara</title>
+<style>
+  body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: black url('IMG_3615.jpeg') no-repeat center top;
+    background-size: cover;
+  }
+  header, section, footer {padding:20px; max-width:900px; margin:auto;}
+  h1 {font-size:2rem; color:#ff0000;}
+  .highlight {color:#ff0000; font-weight:bold;}
+  .card {
+    background: rgba(0,0,0,0.8);
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+  }
+  label {display:block; margin-top:10px;}
+  input, select, textarea {
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:6px;
+    border:none;
+  }
+  .btn {
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 20px;
+    background:#ff0000;
+    color:#fff;
+    font-size:1.1rem;
+    text-decoration:none;
+    border-radius:8px;
+    text-align:center;
+  }
+  .small {font-size:0.9rem; color:#ccc;}
+</style>
+</head>
+<body>
+  <header>
+    <h1>NP300 <span class="highlight">Immobiliser Kit</span></h1>
+    <p>Protect your Nissan Navara NP300 from theft with our plug-and-play immobiliser. <br>
+    <strong>From just £28</strong> — easy install, works with manual & automatic models.</p>
+  </header>
+
+  <section class="card">
+    <h2>Place Your Order</h2>
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+      <!-- PayPal setup -->
+      <input type="hidden" name="cmd" value="_xclick">
+      <input type="hidden" name="business" value="YOUR_PAYPAL_EMAIL_HERE">
+      <input type="hidden" name="item_name" value="NP300 Immobiliser Kit">
+      <input type="hidden" name="currency_code" value="GBP">
+
+      <label>Your Name</label>
+      <input type="text" name="first_name" required>
+
+      <label>Address</label>
+      <textarea name="address1" required></textarea>
+
+      <label>Contact Number</label>
+      <input type="text" name="night_phone_b" required>
+
+      <label>Vehicle Type</label>
+      <select name="custom">
+        <option value="Manual">Manual</option>
+        <option value="Automatic">Automatic</option>
+      </select>
+
+      <label>Choose Package</label>
+      <select name="amount">
+        <option value="28.00">£28 — 1 Fob</option>
+        <option value="32.00">£32 — 2 Fobs</option>
+      </select>
+
+      <button type="submit" class="btn">Buy Now via PayPal</button>
+    </form>
+    <p class="small">Secure checkout handled by PayPal. Don’t forget to include your details for shipping.</p>
+  </section>
+
+  <footer>
+    <p class="small">© 2025 NP300 Immobiliser Kit. Not affiliated with Nissan. Images based on promotional material.</p>
+  </footer>
+</body>
+</html>
